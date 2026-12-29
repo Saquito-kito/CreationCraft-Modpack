@@ -1,0 +1,40 @@
+#Controls the reduction ratio of food effect duration. A larger value results in a shorter duration (effect duration is divided by this value)
+# Default: 3
+# Range: 2 ~ 20
+merammerFoodDurationRate = 3
+#Base duration of Weakness applied by Soultaking.
+# Default: 80
+# Range: > -1
+soultakingWeaknessDurationBase = 80
+#Base duration of Vulnerable applied by Soultaking.
+# Default: 80
+# Range: > -1
+soultakingVulnerableDurationBase = 80
+#Base duration of Fettered applied by Clinging.
+# Default: 60
+# Range: > -1
+clingingFetteredDurationBase = 60
+#Base range to disable mob spawning added by Faithful. Adds to the default 24 blocks.
+# Default: 8
+# Range: > 0
+faithfulDisableMobSpawningRange = 8
+#Base damage bonus applied by Undertaking Touch when attacking undead mobs.
+# Default: 4
+# Range: > 1
+underTakingTouchUndeadDamageBonus = 4
+#Base damage reduction of Warmth against freezing damage.
+# Default: 0.25
+# Range: 0.0 ~ 10.0
+warmthDamageReduction = 0.25
+#Base damage of devour spell.
+# Default: 20
+# Range: > 1
+devourDamageBase = 20
+#Horizontal radius around a death in which an Animavoria can gain nectar.
+# Default: 3
+# Range: 0 ~ 8
+animavoriaHorizontalRadius = 3
+#Vertical radius around a death in which an Animavoria can gain nectar.
+# Default: 2
+# Range: 0 ~ 8
+animavoriaVerticalRadius = 2

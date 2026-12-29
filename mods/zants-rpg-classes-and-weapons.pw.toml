@@ -1,0 +1,13 @@
+name = "Zant's RPG Classes and Weapons"
+filename = "zants-rpg-classes-and-weapons-0.34.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f667ed374112a54634e37b215873d95b3c87e68e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10296785
+project-id = 1835075

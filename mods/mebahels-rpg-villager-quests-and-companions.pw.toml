@@ -1,0 +1,13 @@
+name = "Mebahel's RPG - Villager Quests and Companions"
+filename = "mebahel-rpg-quest-5.1.2-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "645d7dd23c035ea89b4756b102816c58872a4312"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10634562
+project-id = 1575551

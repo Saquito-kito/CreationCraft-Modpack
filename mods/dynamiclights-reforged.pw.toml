@@ -1,0 +1,13 @@
+name = "Sodium/Embeddium Dynamic Lights"
+filename = "sodium_dynamic_lights-2.0.2-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "39d7d89cf5ed65e9ab3db75362987b3731b148e0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10397577
+project-id = 551736

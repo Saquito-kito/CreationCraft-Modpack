@@ -1,0 +1,13 @@
+name = "Blocklings Revival"
+filename = "blocklings-neoforge-1.21.1-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4a4bb213aa8857856b927b2a18e095a21e52409b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9704036
+project-id = 1652661

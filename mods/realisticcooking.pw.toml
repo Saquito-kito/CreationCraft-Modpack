@@ -1,0 +1,13 @@
+name = "realisticcooking"
+filename = "examplemod-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0804ee39b330c526aa0f4291fd8bf55087b88ec3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9388018
+project-id = 1772981

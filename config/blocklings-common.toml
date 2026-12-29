@@ -1,0 +1,633 @@
+[Abilities]
+	#Master toggle for the modular type ability system.
+	enabled = true
+
+	[Abilities.grass]
+		passiveEnabled = true
+		activeEnabled = true
+		# Default: 0.33
+		# Range: 0.0 ~ 1.0
+		passiveChance = 0.33
+		# Default: 3
+		# Range: 1 ~ 32
+		radius = 3
+		# Default: 60
+		# Range: 5 ~ 600
+		activeCooldownSeconds = 60
+		# Default: 20
+		# Range: 5 ~ 120
+		activeDurationSeconds = 20
+
+	[Abilities.dirt]
+		passiveEnabled = true
+		activeEnabled = true
+		# Default: 0.33
+		# Range: 0.0 ~ 1.0
+		passiveChance = 0.33
+		# Default: 3
+		# Range: 1 ~ 32
+		radius = 3
+		# Default: 60
+		# Range: 5 ~ 600
+		activeCooldownSeconds = 60
+		# Default: 20
+		# Range: 5 ~ 120
+		activeDurationSeconds = 20
+
+	[Abilities.wood]
+		passiveEnabled = true
+		activeEnabled = true
+		# Default: 0.15
+		# Range: 0.0 ~ 1.0
+		passiveChance = 0.15
+		# Default: 4
+		# Range: 1 ~ 32
+		radius = 4
+		# Default: 90
+		# Range: 5 ~ 600
+		activeCooldownSeconds = 90
+		# Default: 20
+		# Range: 5 ~ 120
+		activeDurationSeconds = 20
+
+	[Abilities.stone]
+		passiveEnabled = true
+		activeEnabled = true
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		passiveChance = 0.0
+		# Default: 8
+		# Range: 1 ~ 32
+		radius = 8
+		# Default: 120
+		# Range: 5 ~ 600
+		activeCooldownSeconds = 120
+		# Default: 20
+		# Range: 5 ~ 120
+		activeDurationSeconds = 20
+
+	[Abilities.iron]
+		passiveEnabled = true
+		activeEnabled = true
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		passiveChance = 0.0
+		# Default: 4
+		# Range: 1 ~ 32
+		radius = 4
+		# Default: 60
+		# Range: 5 ~ 600
+		activeCooldownSeconds = 60
+		# Default: 20
+		# Range: 5 ~ 120
+		activeDurationSeconds = 20
+
+	[Abilities.gold]
+		passiveEnabled = true
+		activeEnabled = true
+		# Default: 0.1
+		# Range: 0.0 ~ 1.0
+		passiveChance = 0.1
+		# Default: 8
+		# Range: 1 ~ 32
+		radius = 8
+		# Default: 90
+		# Range: 5 ~ 600
+		activeCooldownSeconds = 90
+		# Default: 20
+		# Range: 5 ~ 120
+		activeDurationSeconds = 20
+
+	[Abilities.diamond]
+		passiveEnabled = true
+		activeEnabled = true
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		passiveChance = 0.0
+		# Default: 8
+		# Range: 1 ~ 32
+		radius = 8
+		# Default: 120
+		# Range: 5 ~ 600
+		activeCooldownSeconds = 120
+		# Default: 20
+		# Range: 5 ~ 120
+		activeDurationSeconds = 20
+
+	[Abilities.emerald]
+		passiveEnabled = true
+		activeEnabled = true
+		# Default: 0.05
+		# Range: 0.0 ~ 1.0
+		passiveChance = 0.05
+		# Default: 8
+		# Range: 1 ~ 32
+		radius = 8
+		# Default: 90
+		# Range: 5 ~ 600
+		activeCooldownSeconds = 90
+		# Default: 20
+		# Range: 5 ~ 120
+		activeDurationSeconds = 20
+
+	[Abilities.lapis]
+		passiveEnabled = true
+		activeEnabled = true
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		passiveChance = 0.0
+		# Default: 8
+		# Range: 1 ~ 32
+		radius = 8
+		# Default: 90
+		# Range: 5 ~ 600
+		activeCooldownSeconds = 90
+		# Default: 20
+		# Range: 5 ~ 120
+		activeDurationSeconds = 20
+
+	[Abilities.obsidian]
+		passiveEnabled = true
+		activeEnabled = true
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		passiveChance = 0.0
+		# Default: 6
+		# Range: 1 ~ 32
+		radius = 6
+		# Default: 120
+		# Range: 5 ~ 600
+		activeCooldownSeconds = 120
+		# Default: 20
+		# Range: 5 ~ 120
+		activeDurationSeconds = 20
+
+	[Abilities.glowstone]
+		passiveEnabled = true
+		activeEnabled = true
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		passiveChance = 0.0
+		# Default: 8
+		# Range: 1 ~ 32
+		radius = 8
+		# Default: 60
+		# Range: 5 ~ 600
+		activeCooldownSeconds = 60
+		# Default: 20
+		# Range: 5 ~ 120
+		activeDurationSeconds = 20
+
+	[Abilities.quartz]
+		passiveEnabled = true
+		activeEnabled = true
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		passiveChance = 0.0
+		# Default: 6
+		# Range: 1 ~ 32
+		radius = 6
+		# Default: 60
+		# Range: 5 ~ 600
+		activeCooldownSeconds = 60
+		# Default: 20
+		# Range: 5 ~ 120
+		activeDurationSeconds = 20
+
+	[Abilities.netherite]
+		passiveEnabled = true
+		activeEnabled = true
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		passiveChance = 0.0
+		# Default: 8
+		# Range: 1 ~ 32
+		radius = 8
+		# Default: 180
+		# Range: 5 ~ 600
+		activeCooldownSeconds = 180
+		# Default: 20
+		# Range: 5 ~ 120
+		activeDurationSeconds = 20
+
+	[Abilities.pumpkin]
+		passiveEnabled = true
+		activeEnabled = true
+		# Default: 0.35
+		# Range: 0.0 ~ 1.0
+		passiveChance = 0.35
+		# Default: 4
+		# Range: 1 ~ 32
+		radius = 4
+		# Default: 60
+		# Range: 5 ~ 600
+		activeCooldownSeconds = 60
+		# Default: 20
+		# Range: 5 ~ 120
+		activeDurationSeconds = 20
+
+[Upgrade]
+	#Chance (0.0–1.0) that crouching + food evolves the natural blockling type per feed. Lower = more feeds needed (less instant). Default: 0.10.
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	evolveSuccessChance = 0.1
+	#Number of crouching + food feeds required to evolve the natural blockling type. Higher = more resources needed (less cheaty). Default: 16.
+	# Default: 16
+	# Range: 1 ~ 10000
+	evolveRequiredFeeds = 16
+	#Whether crouching + food can evolve a blockling's type at all.
+	#Set to false so a type's effects (e.g. netherite) can only be obtained by finding and taming that type in the world, not by feeding a cheap blockling.
+	#Default: true.
+	allowFeedEvolution = true
+	#Chance (0.0–1.0) per feed that feeding an untamed blockling its food tames it. Lower = harder (less first-try taming). Default: 0.10.
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	tameSuccessChance = 0.1
+	#Chance (0.0–1.0) that food without crouching changes the primary type. Original default: 0.25.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	primaryTypeChangeChance = 0.25
+
+[Gathering]
+	#Whether mining, woodcutting and farming keep breaking blocks once the blockling's inventory is full.
+	#True restores the old behaviour: the surplus is thrown on the ground, where it despawns after five minutes if nobody picks it up.
+	#False pauses the task until there is room again (use a deposit-to-container task to keep it working).
+	#Default: false.
+	dropGatheredItemsWhenFull = false
+
+[Spawn]
+	#Master switch for natural/chunk blockling spawning.
+	enabled = true
+	#Max untamed blocklings assigned to each player (0 = unlimited).
+	#Each player has a separate budget, so one player cannot use up another's.
+	#Blocklings do not consume the vanilla creature cap (default 12).
+	# Default: 12
+	# Range: 0 ~ 64
+	nearbyCap = 12
+	#Horizontal radius used for nearbyCap and duplicate-type checks.
+	# Default: 40.0
+	# Range: 1.0 ~ 256.0
+	nearbyRadius = 40.0
+	#If true, reject a spawn when another nearby blockling already has the same primary type.
+	#Makes the world feel emptier; leave false for healthier population.
+	preventDuplicateNearbyType = false
+	#Spawn a one-time pack of wild blocklings near each player on first join.
+	#Does not repeat when the player reconnects.
+	starterSpawnEnabled = false
+	#How many wild blocklings to spawn in the starter pack.
+	# Default: 5
+	# Range: 0 ~ 16
+	starterSpawnCount = 5
+	#Horizontal radius around the player used for starter pack positions.
+	# Default: 12
+	# Range: 2 ~ 48
+	starterSpawnRadius = 12
+	#Ticks to wait after login before spawning the starter pack (chunk load).
+	# Default: 40
+	# Range: 1 ~ 200
+	starterSpawnDelayTicks = 40
+
+		[Spawn.types.grass]
+			#Whether this blockling type can be chosen for natural/chunk spawns.
+			enabled = true
+			#Relative weight among valid candidates at a spawn location. Higher = more common.
+			# Default: 33
+			# Range: 0 ~ 10000
+			spawnWeight = 33
+			#Extra biome ids (minecraft:plains) or tags (#minecraft:is_forest).
+			#With biomeMode AND: must also match Java spawn predicates.
+			#With biomeMode OVERRIDE: if non-empty, only this list is used (predicates ignored).
+			extraBiomes = []
+			#AND = predicates + extraBiomes (if any). OVERRIDE = extraBiomes only when non-empty.
+			biomeMode = "AND"
+
+		[Spawn.types.dirt]
+			#Whether this blockling type can be chosen for natural/chunk spawns.
+			enabled = true
+			#Relative weight among valid candidates at a spawn location. Higher = more common.
+			# Default: 100
+			# Range: 0 ~ 10000
+			spawnWeight = 100
+			#Extra biome ids (minecraft:plains) or tags (#minecraft:is_forest).
+			#With biomeMode AND: must also match Java spawn predicates.
+			#With biomeMode OVERRIDE: if non-empty, only this list is used (predicates ignored).
+			extraBiomes = []
+			#AND = predicates + extraBiomes (if any). OVERRIDE = extraBiomes only when non-empty.
+			biomeMode = "AND"
+
+		[Spawn.types.oak_log]
+			#Whether this blockling type can be chosen for natural/chunk spawns.
+			enabled = true
+			#Relative weight among valid candidates at a spawn location. Higher = more common.
+			# Default: 100
+			# Range: 0 ~ 10000
+			spawnWeight = 100
+			#Extra biome ids (minecraft:plains) or tags (#minecraft:is_forest).
+			#With biomeMode AND: must also match Java spawn predicates.
+			#With biomeMode OVERRIDE: if non-empty, only this list is used (predicates ignored).
+			extraBiomes = []
+			#AND = predicates + extraBiomes (if any). OVERRIDE = extraBiomes only when non-empty.
+			biomeMode = "AND"
+
+		[Spawn.types.birch_log]
+			#Whether this blockling type can be chosen for natural/chunk spawns.
+			enabled = true
+			#Relative weight among valid candidates at a spawn location. Higher = more common.
+			# Default: 100
+			# Range: 0 ~ 10000
+			spawnWeight = 100
+			#Extra biome ids (minecraft:plains) or tags (#minecraft:is_forest).
+			#With biomeMode AND: must also match Java spawn predicates.
+			#With biomeMode OVERRIDE: if non-empty, only this list is used (predicates ignored).
+			extraBiomes = []
+			#AND = predicates + extraBiomes (if any). OVERRIDE = extraBiomes only when non-empty.
+			biomeMode = "AND"
+
+		[Spawn.types.spruce_log]
+			#Whether this blockling type can be chosen for natural/chunk spawns.
+			enabled = true
+			#Relative weight among valid candidates at a spawn location. Higher = more common.
+			# Default: 100
+			# Range: 0 ~ 10000
+			spawnWeight = 100
+			#Extra biome ids (minecraft:plains) or tags (#minecraft:is_forest).
+			#With biomeMode AND: must also match Java spawn predicates.
+			#With biomeMode OVERRIDE: if non-empty, only this list is used (predicates ignored).
+			extraBiomes = []
+			#AND = predicates + extraBiomes (if any). OVERRIDE = extraBiomes only when non-empty.
+			biomeMode = "AND"
+
+		[Spawn.types.jungle_log]
+			#Whether this blockling type can be chosen for natural/chunk spawns.
+			enabled = true
+			#Relative weight among valid candidates at a spawn location. Higher = more common.
+			# Default: 100
+			# Range: 0 ~ 10000
+			spawnWeight = 100
+			#Extra biome ids (minecraft:plains) or tags (#minecraft:is_forest).
+			#With biomeMode AND: must also match Java spawn predicates.
+			#With biomeMode OVERRIDE: if non-empty, only this list is used (predicates ignored).
+			extraBiomes = []
+			#AND = predicates + extraBiomes (if any). OVERRIDE = extraBiomes only when non-empty.
+			biomeMode = "AND"
+
+		[Spawn.types.dark_oak_log]
+			#Whether this blockling type can be chosen for natural/chunk spawns.
+			enabled = true
+			#Relative weight among valid candidates at a spawn location. Higher = more common.
+			# Default: 100
+			# Range: 0 ~ 10000
+			spawnWeight = 100
+			#Extra biome ids (minecraft:plains) or tags (#minecraft:is_forest).
+			#With biomeMode AND: must also match Java spawn predicates.
+			#With biomeMode OVERRIDE: if non-empty, only this list is used (predicates ignored).
+			extraBiomes = []
+			#AND = predicates + extraBiomes (if any). OVERRIDE = extraBiomes only when non-empty.
+			biomeMode = "AND"
+
+		[Spawn.types.acacia_log]
+			#Whether this blockling type can be chosen for natural/chunk spawns.
+			enabled = true
+			#Relative weight among valid candidates at a spawn location. Higher = more common.
+			# Default: 100
+			# Range: 0 ~ 10000
+			spawnWeight = 100
+			#Extra biome ids (minecraft:plains) or tags (#minecraft:is_forest).
+			#With biomeMode AND: must also match Java spawn predicates.
+			#With biomeMode OVERRIDE: if non-empty, only this list is used (predicates ignored).
+			extraBiomes = []
+			#AND = predicates + extraBiomes (if any). OVERRIDE = extraBiomes only when non-empty.
+			biomeMode = "AND"
+
+		[Spawn.types.stone]
+			#Whether this blockling type can be chosen for natural/chunk spawns.
+			enabled = true
+			#Relative weight among valid candidates at a spawn location. Higher = more common.
+			# Default: 100
+			# Range: 0 ~ 10000
+			spawnWeight = 100
+			#Extra biome ids (minecraft:plains) or tags (#minecraft:is_forest).
+			#With biomeMode AND: must also match Java spawn predicates.
+			#With biomeMode OVERRIDE: if non-empty, only this list is used (predicates ignored).
+			extraBiomes = []
+			#AND = predicates + extraBiomes (if any). OVERRIDE = extraBiomes only when non-empty.
+			biomeMode = "AND"
+
+		[Spawn.types.iron]
+			#Whether this blockling type can be chosen for natural/chunk spawns.
+			enabled = true
+			#Relative weight among valid candidates at a spawn location. Higher = more common.
+			# Default: 100
+			# Range: 0 ~ 10000
+			spawnWeight = 100
+			#Extra biome ids (minecraft:plains) or tags (#minecraft:is_forest).
+			#With biomeMode AND: must also match Java spawn predicates.
+			#With biomeMode OVERRIDE: if non-empty, only this list is used (predicates ignored).
+			extraBiomes = []
+			#AND = predicates + extraBiomes (if any). OVERRIDE = extraBiomes only when non-empty.
+			biomeMode = "AND"
+
+		[Spawn.types.quartz]
+			#Whether this blockling type can be chosen for natural/chunk spawns.
+			enabled = true
+			#Relative weight among valid candidates at a spawn location. Higher = more common.
+			# Default: 100
+			# Range: 0 ~ 10000
+			spawnWeight = 100
+			#Extra biome ids (minecraft:plains) or tags (#minecraft:is_forest).
+			#With biomeMode AND: must also match Java spawn predicates.
+			#With biomeMode OVERRIDE: if non-empty, only this list is used (predicates ignored).
+			extraBiomes = []
+			#AND = predicates + extraBiomes (if any). OVERRIDE = extraBiomes only when non-empty.
+			biomeMode = "AND"
+
+		[Spawn.types.lapis]
+			#Whether this blockling type can be chosen for natural/chunk spawns.
+			enabled = true
+			#Relative weight among valid candidates at a spawn location. Higher = more common.
+			# Default: 100
+			# Range: 0 ~ 10000
+			spawnWeight = 100
+			#Extra biome ids (minecraft:plains) or tags (#minecraft:is_forest).
+			#With biomeMode AND: must also match Java spawn predicates.
+			#With biomeMode OVERRIDE: if non-empty, only this list is used (predicates ignored).
+			extraBiomes = []
+			#AND = predicates + extraBiomes (if any). OVERRIDE = extraBiomes only when non-empty.
+			biomeMode = "AND"
+
+		[Spawn.types.gold]
+			#Whether this blockling type can be chosen for natural/chunk spawns.
+			enabled = true
+			#Relative weight among valid candidates at a spawn location. Higher = more common.
+			# Default: 100
+			# Range: 0 ~ 10000
+			spawnWeight = 100
+			#Extra biome ids (minecraft:plains) or tags (#minecraft:is_forest).
+			#With biomeMode AND: must also match Java spawn predicates.
+			#With biomeMode OVERRIDE: if non-empty, only this list is used (predicates ignored).
+			extraBiomes = []
+			#AND = predicates + extraBiomes (if any). OVERRIDE = extraBiomes only when non-empty.
+			biomeMode = "AND"
+
+		[Spawn.types.emerald]
+			#Whether this blockling type can be chosen for natural/chunk spawns.
+			enabled = true
+			#Relative weight among valid candidates at a spawn location. Higher = more common.
+			# Default: 100
+			# Range: 0 ~ 10000
+			spawnWeight = 100
+			#Extra biome ids (minecraft:plains) or tags (#minecraft:is_forest).
+			#With biomeMode AND: must also match Java spawn predicates.
+			#With biomeMode OVERRIDE: if non-empty, only this list is used (predicates ignored).
+			extraBiomes = []
+			#AND = predicates + extraBiomes (if any). OVERRIDE = extraBiomes only when non-empty.
+			biomeMode = "AND"
+
+		[Spawn.types.diamond]
+			#Whether this blockling type can be chosen for natural/chunk spawns.
+			enabled = true
+			#Relative weight among valid candidates at a spawn location. Higher = more common.
+			# Default: 100
+			# Range: 0 ~ 10000
+			spawnWeight = 100
+			#Extra biome ids (minecraft:plains) or tags (#minecraft:is_forest).
+			#With biomeMode AND: must also match Java spawn predicates.
+			#With biomeMode OVERRIDE: if non-empty, only this list is used (predicates ignored).
+			extraBiomes = []
+			#AND = predicates + extraBiomes (if any). OVERRIDE = extraBiomes only when non-empty.
+			biomeMode = "AND"
+
+		[Spawn.types.netherite]
+			#Whether this blockling type can be chosen for natural/chunk spawns.
+			enabled = true
+			#Relative weight among valid candidates at a spawn location. Higher = more common.
+			# Default: 100
+			# Range: 0 ~ 10000
+			spawnWeight = 100
+			#Extra biome ids (minecraft:plains) or tags (#minecraft:is_forest).
+			#With biomeMode AND: must also match Java spawn predicates.
+			#With biomeMode OVERRIDE: if non-empty, only this list is used (predicates ignored).
+			extraBiomes = []
+			#AND = predicates + extraBiomes (if any). OVERRIDE = extraBiomes only when non-empty.
+			biomeMode = "AND"
+
+		[Spawn.types.obsidian]
+			#Whether this blockling type can be chosen for natural/chunk spawns.
+			enabled = true
+			#Relative weight among valid candidates at a spawn location. Higher = more common.
+			# Default: 100
+			# Range: 0 ~ 10000
+			spawnWeight = 100
+			#Extra biome ids (minecraft:plains) or tags (#minecraft:is_forest).
+			#With biomeMode AND: must also match Java spawn predicates.
+			#With biomeMode OVERRIDE: if non-empty, only this list is used (predicates ignored).
+			extraBiomes = []
+			#AND = predicates + extraBiomes (if any). OVERRIDE = extraBiomes only when non-empty.
+			biomeMode = "AND"
+
+		[Spawn.types.glowstone]
+			#Whether this blockling type can be chosen for natural/chunk spawns.
+			enabled = true
+			#Relative weight among valid candidates at a spawn location. Higher = more common.
+			# Default: 100
+			# Range: 0 ~ 10000
+			spawnWeight = 100
+			#Extra biome ids (minecraft:plains) or tags (#minecraft:is_forest).
+			#With biomeMode AND: must also match Java spawn predicates.
+			#With biomeMode OVERRIDE: if non-empty, only this list is used (predicates ignored).
+			extraBiomes = []
+			#AND = predicates + extraBiomes (if any). OVERRIDE = extraBiomes only when non-empty.
+			biomeMode = "AND"
+
+		[Spawn.types.pumpkin]
+			#Whether this blockling type can be chosen for natural/chunk spawns.
+			enabled = true
+			#Relative weight among valid candidates at a spawn location. Higher = more common.
+			# Default: 25
+			# Range: 0 ~ 10000
+			spawnWeight = 25
+			#Extra biome ids (minecraft:plains) or tags (#minecraft:is_forest).
+			#With biomeMode AND: must also match Java spawn predicates.
+			#With biomeMode OVERRIDE: if non-empty, only this list is used (predicates ignored).
+			extraBiomes = []
+			#AND = predicates + extraBiomes (if any). OVERRIDE = extraBiomes only when non-empty.
+			biomeMode = "AND"
+
+		[Spawn.types.sponge]
+			#Whether this blockling type can be chosen for natural/chunk spawns.
+			enabled = true
+			#Relative weight among valid candidates at a spawn location. Higher = more common.
+			# Default: 1
+			# Range: 0 ~ 10000
+			spawnWeight = 1
+			#Extra biome ids (minecraft:plains) or tags (#minecraft:is_forest).
+			#With biomeMode AND: must also match Java spawn predicates.
+			#With biomeMode OVERRIDE: if non-empty, only this list is used (predicates ignored).
+			extraBiomes = []
+			#AND = predicates + extraBiomes (if any). OVERRIDE = extraBiomes only when non-empty.
+			biomeMode = "AND"
+
+		[Spawn.types.wetsponge]
+			#Whether this blockling type can be chosen for natural/chunk spawns.
+			enabled = true
+			#Relative weight among valid candidates at a spawn location. Higher = more common.
+			# Default: 1
+			# Range: 0 ~ 10000
+			spawnWeight = 1
+			#Extra biome ids (minecraft:plains) or tags (#minecraft:is_forest).
+			#With biomeMode AND: must also match Java spawn predicates.
+			#With biomeMode OVERRIDE: if non-empty, only this list is used (predicates ignored).
+			extraBiomes = []
+			#AND = predicates + extraBiomes (if any). OVERRIDE = extraBiomes only when non-empty.
+			biomeMode = "AND"
+
+		[Spawn.types.villager]
+			#Whether this blockling type can be chosen for natural/chunk spawns.
+			enabled = true
+			#Relative weight among valid candidates at a spawn location. Higher = more common.
+			# Default: 1
+			# Range: 0 ~ 10000
+			spawnWeight = 1
+			#Extra biome ids (minecraft:plains) or tags (#minecraft:is_forest).
+			#With biomeMode AND: must also match Java spawn predicates.
+			#With biomeMode OVERRIDE: if non-empty, only this list is used (predicates ignored).
+			extraBiomes = []
+			#AND = predicates + extraBiomes (if any). OVERRIDE = extraBiomes only when non-empty.
+			biomeMode = "AND"
+
+[Mining]
+	#The list of blocks (as registry names) to ensure are included in the list of blocks that are regarded as ores.
+	#Any block with an ores tag will automatically be added, so only include ores without that tag here.
+	#NOT ALL BLOCKS ARE GUARANTEED TO WORK.
+	#Example: ["minecraft:stone", "minecraft:obsidian"]
+	additionalOres = []
+	#The list of blocks (as registry names) to ensure are excluded from the list of blocks that regarded as ores.
+	#Any block with an ores tag will automatically be added unless specified here.
+	#This is useful if you notice modded blocks that are tagged as ores that you don't want/think should be.
+	#Example: ["minecraft:coal_ore", "minecraft:diamond_ore"]
+	excludedOres = []
+
+[Woodcutting]
+	#The default minimum number of leaves blocks for each log block to classify a tree as valid.
+	#E.g. a ratio of 2.0 means that 5 connected logs and more than 10 connected leaves would classify as a tree.
+	#This can be changed on a per task basis using the slider when configuring a woodcutting task.
+	#This is also used as the ratio to find trees for log blocklings' passive abilities.
+	# Default: 0.0
+	# Range: 0.0 ~ 4.0
+	defaultMinLeavesToLogRatio = 0.0
+	#The list of tuples of blocks that you want to additionally add as trees
+	#This is useful for modded trees that don't already have support.
+	#NOT ALL BLOCKS ARE GUARANTEED TO WORK.
+	#Example: ["[minecraft:oak_log; minecraft:oak_leaves; minecraft:oak_sapling]", "[...]"]
+	#This would add oak trees as a custom tree (but they already have support so you don't need to add them here).
+	customTrees = []
+
+[Farming]
+	#The list of blocks (as registry names) to ensure are included in the list of blocks that are regarded as crops.
+	#NOT ALL BLOCKS ARE GUARANTEED TO WORK.
+	#Example: ["minecraft:wheat", "minecraft:melon"]
+	additionalCrops = []
+	#The list of blocks (as registry names) to ensure are excluded from the list of blocks that regarded as crops.
+	#This is useful if you notice modded blocks that have been added as crops that you don't want/think should be.
+	#Example: ["minecraft:wheat", "minecraft:melon"]
+	excludedCrops = []

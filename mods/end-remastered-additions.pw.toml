@@ -1,0 +1,13 @@
+name = "End Remastered Expanded"
+filename = "endrem_additions-neoforge-1.3.0-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "faaeb076e165d3e39d8bc1b04904089811d4d99c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10594184
+project-id = 1365790

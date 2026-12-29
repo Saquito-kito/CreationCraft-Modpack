@@ -1,0 +1,11 @@
+name = "Creation Craft"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "58e165c80902df10755ef7f4aa21d80926a2baf0b21c941879e07372e596c960"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.269"

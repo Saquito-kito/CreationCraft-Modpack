@@ -1,0 +1,3 @@
+[Misc]
+	#When true, evolved blocklings use only the primary-type texture. When false (default), the natural type is blended over the primary type with the legacy mask overlays.
+	disableDirtyBlocklings = false

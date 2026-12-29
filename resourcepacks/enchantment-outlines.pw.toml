@@ -1,0 +1,13 @@
+name = "Enchantment Outlines"
+filename = "Enchantment-Outlines.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3f38aac8df4c9ae74dacc94081a156168fdb0a86"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10570768
+project-id = 1264102

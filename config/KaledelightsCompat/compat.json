@@ -1,0 +1,17 @@
+{
+  "_note": "Kaledelights: Compatibility - feature switches. Edit, then run /reload (no restart needed).",
+
+  "choppingBoard": {
+    "enabled": true,
+    "_note": "true = keep Kaleidoscope Cookery's chopping board as-is. false = remove it player-side: the item becomes hidden and unobtainable, its crafting recipe is disabled and the block is replaced with air. Note: the Farmer's Delight cutting board + Kaleidoscope knife cutting recipes stay available either way."
+  },
+
+  "otherCompat": {
+    "oilPotSystem": true,
+    "millstoneOil": true,
+    "sushiUnification": true,
+    "teaSystem": true,
+    "recipeMigration": true,
+    "skilletRestore": true
+  }
+}

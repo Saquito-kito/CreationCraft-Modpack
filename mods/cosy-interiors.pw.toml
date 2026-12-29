@@ -1,0 +1,13 @@
+name = "Cosy Interiors"
+filename = "cosyinteriors-1.1.0-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ca931e22f2ec4f040f3e8dd8158e6d0d1fb2dda1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10588377
+project-id = 1866868

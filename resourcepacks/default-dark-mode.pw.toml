@@ -1,0 +1,13 @@
+name = "Default Dark Mode"
+filename = "Default-Dark-Mode-1.21.2-2026.12.0.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8df5d3691cd3e8496115f65fa39088a3620af48f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10255296
+project-id = 349116

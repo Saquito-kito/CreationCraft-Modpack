@@ -1,0 +1,13 @@
+name = "Eidolon : Edoni"
+filename = "eidolon_edoni-1.2.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3ec82fe49fbd2b1bf8e8e6c767cb69f20b76279e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9434436
+project-id = 1362825

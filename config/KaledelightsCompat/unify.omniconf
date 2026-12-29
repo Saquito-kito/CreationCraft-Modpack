@@ -1,0 +1,120 @@
+# Kaledelights: Compatibility - OEI / OEB unification rules
+# Edit this file, then run /reload in game - no restart needed.
+# Lines starting with # are comments. Switches are true / false.
+# List values go one per line between < and >.
+
+@CONFIG_VERSION: 1
+
+##########################################################################################################
+# Rule Groups
+#--------------------------------------------------------------------------------------------------------#
+# Switch a group off with false, and this mod actively removes that group of
+# unifications (a data pack can only add rules, so disabling needs runtime pruning).
+# Groups come from unify_presets.json - new groups show up here automatically.
+# To keep just ONE item (not a whole group), use the Blacklist section below instead.
+##########################################################################################################
+
+"Rule Groups" {
+    # Delete duplicate items (target: minecraft:air)
+    B:deleteItems=true
+
+    # Salted fish variants to smc:salt_fish
+    B:saltedFish=true
+
+    # Tomatoes and tomato seeds to Farmer's Delight
+    B:tomato=true
+
+    # Dough and flour to Farmer's Delight / Create
+    B:doughAndFlour=true
+
+    # Rice and cooked rice to Farmer's Delight
+    B:riceAndMeal=true
+
+    # Squid, tentacles and calamari to Rustic Delight
+    B:squid=true
+
+    # Salt items and salt blocks
+    B:salt=true
+
+    # Wild cucumbers and cucumber seeds
+    B:cucumber=true
+
+    # Cooking oil (butcher:oil, alexsmobs:fish_oil to rusticdelight:cooking_oil)
+    B:cookingOil=true
+
+    # Miscellaneous single-item replacements
+    B:misc=true
+
+    # Coconut / sunflower / cotton / yeast items
+    B:coconutSunflower=true
+
+    # Chili and bell pepper to LTC2 peppers
+    B:pepper=true
+
+    # Garlic / eggplant / pickle variants
+    B:garlicEggplantPickle=true
+
+    # Tofu to Youkai's Feasts
+    B:tofuAndBeanCurd=true
+
+    # Delete duplicate blocks (target: minecraft:air)
+    B:deleteBlocks=true
+
+    # Block unification (handled by OneEnoughBlock)
+    B:blockUnification=true
+}
+
+##########################################################################################################
+# Item Deletion
+#--------------------------------------------------------------------------------------------------------#
+# true (default) = allow rules that replace an item with minecraft:air
+#     (the 43 duplicate items get removed)
+# false = this mod removes NOTHING: the built-in delete rules are pruned at runtime,
+#     and your custom mappings pointing to minecraft:air are skipped.
+# Want to keep only a few items? Leave this true and list their IDs in Blacklist below.
+# NOTE: a few mods' JEI plugins use their own deleted items as recipe catalysts,
+#     so deleting can hide recipes in JEI - set this back to true if that happens.
+# NOTE: this is different from the deleteItems group above (that one covers
+#     only the built-in group).
+##########################################################################################################
+
+"Item Deletion" {
+    B:AllowItemDeletion=true
+}
+
+##########################################################################################################
+# Custom Mappings
+#--------------------------------------------------------------------------------------------------------#
+# Your own unification rules, one per line:
+#     source item ID to target item ID
+# Use minecraft:air as the target to delete the item.
+# Example:
+#     examplemod:my_oil to rusticdelight:cooking_oil
+# All built-in rules (and the item/block IDs involved) are listed in rules.txt,
+# same folder - generated automatically on every reload.
+##########################################################################################################
+
+"Custom Mappings" {
+    S:Items <
+     >
+
+    # Same, but for blocks (handled by OneEnoughBlock).
+    # Example:   kaleidoscope_cookery:chopping_board to minecraft:air
+    S:Blocks <
+     >
+}
+
+##########################################################################################################
+# Blacklist
+#--------------------------------------------------------------------------------------------------------#
+# Items listed here take part in NO unification at all - built-in rules included.
+# ==> THIS IS HOW YOU RESCUE A SINGLE ITEM that would otherwise be deleted or unified:
+#     add its ID here (one per line) and it stays untouched.
+# Example:   kaleidoscope_cookery:mantou
+# The full list of built-in rules is in rules.txt (same folder, auto-generated).
+##########################################################################################################
+
+"Blacklist" {
+    S:Items <
+     >
+}

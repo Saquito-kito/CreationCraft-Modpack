@@ -3,11 +3,11 @@ filename = "blocklings-neoforge-1.21.1-1.1.0.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "4a4bb213aa8857856b927b2a18e095a21e52409b"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/9Ed2iIl3/versions/V5YKC49T/blocklings-neoforge-1.21.1-1.1.0.jar"
+hash-format = "sha512"
+hash = "a4ae002178ce6a6eadc3efbc3e752f9622c0d1a76393dd74ade3f251eef798e07a1c3413eded35ec98d5ee2f89cb67190163e839d9bb04ee3ffdb0f6994b3b0e"
 
 [update]
-[update.curseforge]
-file-id = 9704036
-project-id = 1652661
+[update.modrinth]
+mod-id = "9Ed2iIl3"
+version = "V5YKC49T"

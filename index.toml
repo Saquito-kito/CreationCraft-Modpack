@@ -753,8 +753,12 @@ hash = "a08668f08c95c4c28f37aeb856d2201512154d4e0cc32f538962ddcc7c017edc"
 metafile = true
 
 [[files]]
+file = "mods/blocklings-neoforge-1.21.1-1.1.0.jar"
+hash = "e511ea993439badeabafaa35ed34e05bd768034cdb80d4493f07bbdb33cac104"
+
+[[files]]
 file = "mods/blocklings-revival.pw.toml"
-hash = "99d75ad2d863541f17a44e30a590d30d4507f86dac6be2d1dda604676b2fe77b"
+hash = "b552850fc32adbd52e077e2bcb081f87947da33145d861da91d0328e48390c43"
 metafile = true
 
 [[files]]
@@ -823,24 +827,23 @@ hash = "e2a3aca8101a179153b92e99000a10d06e4b5d285d358fbe457a53690d12dab5"
 metafile = true
 
 [[files]]
-file = "mods/dynamiclights-reforged.pw.toml"
-hash = "8fea2907c8e5f9e15d3f7274d3fb0ee66067460c0297c09e46340606024ac262"
-metafile = true
-
-[[files]]
 file = "mods/eating-animation-forge.pw.toml"
 hash = "36ca501773cbda3b0df3ab3fec5188337fe4f4dd7918dcf0a7fbb5965b1c41c8"
 metafile = true
 
 [[files]]
 file = "mods/eidolon-edoni.pw.toml"
-hash = "aeb2c7264a4d739e36cabaecbf6101d6be92060ac2049b264ac08e8286a11130"
+hash = "cfc4ef04dfe7ac78abf3332dcac0cf0d31cd3185d94a7dcc6aacaa8b37e15a53"
 metafile = true
 
 [[files]]
 file = "mods/eidolon-repraised.pw.toml"
 hash = "54473d91566e424f96f11388851b348e150b22f0768e24c02a6f5cf98b57ebb4"
 metafile = true
+
+[[files]]
+file = "mods/eidolon_edoni-1.2.2.jar"
+hash = "2525a9fa5b72a54febbc16e2127e08ddaadf39181594815fdad183b63c5deebe"
 
 [[files]]
 file = "mods/end-remastered-additions.pw.toml"
@@ -868,8 +871,12 @@ hash = "4b1d9faa20dad803ccc695365bb2abf9c8db66700e18b1036e55b117fda4e07b"
 metafile = true
 
 [[files]]
+file = "mods/entityculling-neoforge-1.12.3-mc1.21.1.jar"
+hash = "a56939ac00f863e561c6e366561ccab75c30456ec35d15ecf754e5a6fa9571c4"
+
+[[files]]
 file = "mods/entityculling.pw.toml"
-hash = "28d0a8aebb1bf7be8b1acef07b9809e1e200f32d85164895990028857a30f18f"
+hash = "d1e078300372d05e18f8e3e08b1a6cfa89f6b318a0001b2ac0025964688844c2"
 metafile = true
 
 [[files]]
@@ -998,11 +1005,6 @@ hash = "bb7fdcba7059fac083d4b8f74cfc2f6d5893a19465709424b545cc5982f995b6"
 metafile = true
 
 [[files]]
-file = "mods/magnesium-extras.pw.toml"
-hash = "ded6ef954cd73938296c92842145d92795fd6e24507fa631b42058a02fdb74b7"
-metafile = true
-
-[[files]]
 file = "mods/mebahels-api.pw.toml"
 hash = "abf2196b1465562dffc8cdd814d4cc1162360fc7d7a3209540b72085e9ca2dc5"
 metafile = true
@@ -1024,8 +1026,12 @@ metafile = true
 
 [[files]]
 file = "mods/modefite-item-definition-backport.pw.toml"
-hash = "7b8d10fae15d98cd9bf9fef5787c76fcc411b34e4719579bbe200d8d81cac264"
+hash = "d5e22fe1cacf92f856df16785fd07587ec709b238aca42c91405ff91aa0bed6d"
 metafile = true
+
+[[files]]
+file = "mods/modefite-neoforge-1.0.1+1.21.1.jar"
+hash = "959272d5a7acc809881da7bcadda84ec8b1bf75ffcd8f84e989758a262bc6696"
 
 [[files]]
 file = "mods/modernfix.pw.toml"
@@ -1118,19 +1124,41 @@ hash = "891ad3905947e6742a1bf10fbe098457f6cd487641eff26f6da322600fcf1dcd"
 metafile = true
 
 [[files]]
+file = "mods/sodium-dynamic-lights.pw.toml"
+hash = "ce214eee12c7b57b34b6ad24effac0f82454fd629a08a9ad8a2c1714c4effa6d"
+metafile = true
+
+[[files]]
 file = "mods/sodium-extra.pw.toml"
 hash = "fcb0058f819b58f58c356dc84a1668b3369f069aad7596c4e3e48f940bbb9559"
 metafile = true
 
 [[files]]
+file = "mods/sodium-extras.pw.toml"
+hash = "a894550a6397562acd43d288f249a3129084566d9d5698fa1a7a15f096e12e46"
+metafile = true
+
+[[files]]
 file = "mods/sodium-options-api.pw.toml"
-hash = "5c7c7e23c0807e057e61ae22eedab104d531d2a22d88ce26c233acee07dc0cf3"
+hash = "639d56a377ff9eeb9298a975fee77d09038d560f85dc2116ed997b78b0bafeaf"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "7540f337533809e84f838a5cccfed12bfca5d7f2f1a8f13a87e407c6b968f2d3"
 metafile = true
+
+[[files]]
+file = "mods/sodium_dynamic_lights-2.0.2+1.21.1-neoforge.jar"
+hash = "9a8804982bf2f3e3f48b5757f1858100de7a82a5dd538c17d5e7d79d73d6813a"
+
+[[files]]
+file = "mods/sodium_extras-2.0.3+1.21.1-neoforge.jar"
+hash = "f3211c5e63dd0c9e739276c8120c39aba3e141f73988f82dab62db6115b21bcc"
+
+[[files]]
+file = "mods/sodium_options_api-2.2.1+1.21.1-neoforge.jar"
+hash = "f7d9bf04eabb9f7709a47be1143cf570b95f1dfea15b3a60c94995376f59a6a0"
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"

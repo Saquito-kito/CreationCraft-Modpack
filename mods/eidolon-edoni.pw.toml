@@ -1,13 +1,13 @@
-name = "Eidolon : Edoni"
+name = "Eidolon:Edoni"
 filename = "eidolon_edoni-1.2.2.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "3ec82fe49fbd2b1bf8e8e6c767cb69f20b76279e"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/fSZPmYn4/versions/uxRS6tho/eidolon_edoni-1.2.2.jar"
+hash-format = "sha512"
+hash = "cf44d5ec8af74d97548975625a993ba342c899d48aaa5defcbf48b33241410ee5b76cf1d5adf59ef1b3aae55558f8ea48ace59bf9d4de478915b4113f4349c21"
 
 [update]
-[update.curseforge]
-file-id = 9434436
-project-id = 1362825
+[update.modrinth]
+mod-id = "fSZPmYn4"
+version = "uxRS6tho"

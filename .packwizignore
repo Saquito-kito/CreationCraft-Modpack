@@ -1,0 +1,12 @@
+.cache/
+crash-reports/
+downloads/
+journeymap/
+logs/
+saves/
+Creation Craft.zip
+packwiz.exe
+options.txt
+usercache.json
+command_history.txt
+oei/

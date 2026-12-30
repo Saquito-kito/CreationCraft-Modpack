@@ -753,10 +753,6 @@ hash = "a08668f08c95c4c28f37aeb856d2201512154d4e0cc32f538962ddcc7c017edc"
 metafile = true
 
 [[files]]
-file = "mods/blocklings-neoforge-1.21.1-1.1.0.jar"
-hash = "e511ea993439badeabafaa35ed34e05bd768034cdb80d4493f07bbdb33cac104"
-
-[[files]]
 file = "mods/blocklings-revival.pw.toml"
 hash = "b552850fc32adbd52e077e2bcb081f87947da33145d861da91d0328e48390c43"
 metafile = true
@@ -842,10 +838,6 @@ hash = "54473d91566e424f96f11388851b348e150b22f0768e24c02a6f5cf98b57ebb4"
 metafile = true
 
 [[files]]
-file = "mods/eidolon_edoni-1.2.2.jar"
-hash = "2525a9fa5b72a54febbc16e2127e08ddaadf39181594815fdad183b63c5deebe"
-
-[[files]]
 file = "mods/end-remastered-additions.pw.toml"
 hash = "95a3dfb0e82fbbf0e6b927df6697b71c72a3b1f84a26d5f3c0a50de9af30ab6e"
 metafile = true
@@ -869,10 +861,6 @@ metafile = true
 file = "mods/entity-texture-features-fabric.pw.toml"
 hash = "4b1d9faa20dad803ccc695365bb2abf9c8db66700e18b1036e55b117fda4e07b"
 metafile = true
-
-[[files]]
-file = "mods/entityculling-neoforge-1.12.3-mc1.21.1.jar"
-hash = "a56939ac00f863e561c6e366561ccab75c30456ec35d15ecf754e5a6fa9571c4"
 
 [[files]]
 file = "mods/entityculling.pw.toml"
@@ -1030,10 +1018,6 @@ hash = "d5e22fe1cacf92f856df16785fd07587ec709b238aca42c91405ff91aa0bed6d"
 metafile = true
 
 [[files]]
-file = "mods/modefite-neoforge-1.0.1+1.21.1.jar"
-hash = "959272d5a7acc809881da7bcadda84ec8b1bf75ffcd8f84e989758a262bc6696"
-
-[[files]]
 file = "mods/modernfix.pw.toml"
 hash = "bbb984add3539d043c608851bb6b30df5bb9cf8b58aa68a7fc051b9fe873519b"
 metafile = true
@@ -1147,18 +1131,6 @@ metafile = true
 file = "mods/sodium.pw.toml"
 hash = "7540f337533809e84f838a5cccfed12bfca5d7f2f1a8f13a87e407c6b968f2d3"
 metafile = true
-
-[[files]]
-file = "mods/sodium_dynamic_lights-2.0.2+1.21.1-neoforge.jar"
-hash = "9a8804982bf2f3e3f48b5757f1858100de7a82a5dd538c17d5e7d79d73d6813a"
-
-[[files]]
-file = "mods/sodium_extras-2.0.3+1.21.1-neoforge.jar"
-hash = "f3211c5e63dd0c9e739276c8120c39aba3e141f73988f82dab62db6115b21bcc"
-
-[[files]]
-file = "mods/sodium_options_api-2.2.1+1.21.1-neoforge.jar"
-hash = "f7d9bf04eabb9f7709a47be1143cf570b95f1dfea15b3a60c94995376f59a6a0"
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
